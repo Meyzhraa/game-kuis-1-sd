@@ -1,4 +1,4 @@
-const CACHE_NAME = 'petualangan-bintang-v3';
+const CACHE_NAME = 'petualangan-bintang-v4';
 const ASSETS = [
     './',
     './index.html',
