@@ -55,7 +55,6 @@ function saveData() {
 function refreshGlobalUI() {
     document.getElementById('hdr-stars').textContent = appData.stars;
     document.getElementById('hdr-badges').textContent = `${appData.unlockedBadges.length}/14`;
-const totalLevelsPossible = 14 * 5;
     document.getElementById('home-player-name').textContent = appData.playerName;
     document.getElementById('btn-sound').textContent = appData.soundOn ? '🔊' : '🔇';
     document.getElementById('btn-bgm').textContent = appData.bgmOn ? '🎵' : '🔕';
