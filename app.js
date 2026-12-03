@@ -54,7 +54,8 @@ function saveData() {
 
 function refreshGlobalUI() {
     document.getElementById('hdr-stars').textContent = appData.stars;
-    document.getElementById('hdr-badges').textContent = `${appData.unlockedBadges.length}/13`;
+    document.getElementById('hdr-badges').textContent = `${appData.unlockedBadges.length}/14`;
+const totalLevelsPossible = 14 * 5;
     document.getElementById('home-player-name').textContent = appData.playerName;
     document.getElementById('btn-sound').textContent = appData.soundOn ? '🔊' : '🔇';
     document.getElementById('btn-bgm').textContent = appData.bgmOn ? '🎵' : '🔕';
@@ -1063,7 +1064,7 @@ function confirmExitPlay() {
    BAGIAN 6: HALAMAN LENCANA & DASHBOARD ORANG TUA (PIN + EXPORT/IMPORT)
    ============================================================================ */
 function renderBadgesPage() {
-    document.getElementById('badges-page-count').textContent = `${appData.unlockedBadges.length}/13`;
+    document.getElementById('badges-page-count').textContent = `${appData.unlockedBadges.length}/14`;
     document.getElementById('badges-collection-grid').innerHTML = Object.values(SUBJECTS).map(s => {
         const unlocked = appData.unlockedBadges.includes(s.id);
         return `
@@ -1103,7 +1104,7 @@ function renderParentDashboard() {
     document.getElementById('par-stars').textContent = `${appData.stars} ⭐`;
     document.getElementById('par-sessions').textContent = appData.sessions.length;
     document.getElementById('par-qcount').textContent = `${QUESTION_BANK.length} Soal`;
-    document.getElementById('par-badges').textContent = `${appData.unlockedBadges.length} / 13`;
+    document.getElementById('par-badges').textContent = `${appData.unlockedBadges.length} / 14`;
 
     // Penguasaan per Mapel
     document.getElementById('par-subject-bars').innerHTML = Object.values(SUBJECTS).map(s => {

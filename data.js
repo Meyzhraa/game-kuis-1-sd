@@ -8,8 +8,8 @@ const WORLDS = [
         icon: '🕌',
         color: 'from-emerald-400 to-teal-600',
         bgSoft: 'bg-emerald-50 border-emerald-300',
-        desc: 'Pendidikan Pancasila, Character Building & Pendidikan Agama Islam',
-        subjects: ['pancasila', 'cb', 'pai']
+        desc: 'Pendidikan Pancasila, Character Building, PAI & Baca Tulis Qur’an (BTQ)',
+subjects: ['pancasila', 'cb', 'pai', 'btq']
     },
     {
         id: 'bahasa',
@@ -53,6 +53,7 @@ const SUBJECTS = {
     pancasila: { id: 'pancasila', name: 'Pendidikan Pancasila', icon: '🇮🇩', badge: 'Bintang Pancasila', badgeIcon: '🎖️', color: 'from-rose-500 to-red-600' },
     cb:        { id: 'cb', name: 'Character Building', icon: '💖', badge: 'Anak Beradab Mulia', badgeIcon: '👑', color: 'from-pink-500 to-rose-600' },
     pai:       { id: 'pai', name: 'Pendidikan Agama Islam', icon: '🕌', badge: 'Anak Sholeh & Sholehah', badgeIcon: '🌙', color: 'from-emerald-600 to-green-700' },
+    btq:       { id: 'btq', name: 'Baca Tulis Qur’an (BTQ)', icon: '🕋', badge: 'Bintang BTQ Ḥalaqah 1', badgeIcon: '📜', color: 'from-teal-600 to-emerald-700' },
     bindo:     { id: 'bindo', name: 'Bahasa Indonesia', icon: '📖', badge: 'Jagoan Bahasa', badgeIcon: '📚', color: 'from-sky-500 to-blue-600' },
     inggris:   { id: 'inggris', name: 'Bahasa Inggris', icon: '🇬🇧', badge: 'English Star Kid', badgeIcon: '🌟', color: 'from-indigo-500 to-violet-600' },
     arab:      { id: 'arab', name: 'Bahasa Arab', icon: '🌴', badge: 'Bintang Bahasa Arab', badgeIcon: '🕌', color: 'from-lime-600 to-green-700' },
